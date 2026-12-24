@@ -1,0 +1,15 @@
+@media screen and (max-width: 900px) {
+    header .nav-links .links .menu-icons {
+        display: flex;
+}
+}
+
+@keyframes change {
+    0%, 50% {
+        background-image:linear-gradient(rgba(32, 24, 0, 0.822),rgba(0, 0, 0, 0.568)),url(../imagens/eugeni.png);
+    }
+
+    60%, 100% {
+        background-image:linear-gradient(rgba(32, 24, 0, 0.822),rgba(0, 0, 0, 0.568)),url(../imagens/ft\ \(31\).jpg);
+    }
+}
